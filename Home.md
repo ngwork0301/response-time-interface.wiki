@@ -1,6 +1,6 @@
 Welcome to the response-time-interface wiki!
 
-## 環境構築メモ
+## 開発環境構築メモ
 
 ``` bash
 % pyenv local 3.10.1
